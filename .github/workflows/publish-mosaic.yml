@@ -1,0 +1,114 @@
+name: Instagram @pxqxh 3x2 Mosaic Auto-Publisher
+
+on:
+  schedule:
+    - cron: '1 3 19,20 12 *'
+    - cron: '20 3 19,20 12 *'
+    - cron: '31 7 19,20 12 *'
+    - cron: '50 7 19,20 12 *'
+    - cron: '31 12 19,20 12 *'
+    - cron: '50 12 19,20 12 *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Execution mode (dry-run = safe test, live = publish to @pxqxh)'
+        type: choice
+        default: 'dry-run'
+        options:
+          - dry-run
+          - live
+      target:
+        description: 'Target slot (due = any due scheduled post, or post-1..post-6)'
+        type: choice
+        default: 'due'
+        options:
+          - due
+          - post-1
+          - post-2
+          - post-3
+          - post-4
+          - post-5
+          - post-6
+
+concurrency:
+  group: pxqxh-mosaic-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run mosaic carousel publisher
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PUBLIC_MEDIA_BASE_URL: ${{ secrets.PUBLIC_MEDIA_BASE_URL }}
+          IG_API_VERSION: ${{ secrets.IG_API_VERSION }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+          INPUT_TARGET: ${{ github.event.inputs.target }}
+        run: |
+          set -euo pipefail
+          MODE="live"
+          TARGET="due"
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            MODE="${INPUT_MODE:-dry-run}"
+            TARGET="${INPUT_TARGET:-due}"
+          fi
+
+          ARGS=(--plan ./pxqxh-mosaic-draft-2026-12-15/schedule_plan.json --summary-out ./run_summary.json)
+          if [ "$TARGET" = "due" ]; then
+            ARGS+=(--due)
+          else
+            POST_NUM="${TARGET#post-}"
+            ARGS+=(--post "$POST_NUM")
+          fi
+          if [ "$MODE" = "live" ]; then
+            ARGS+=(--live)
+          else
+            ARGS+=(--dry-run)
+          fi
+
+          echo "Running: node publish_mosaic_slot.js ${ARGS[*]}"
+          node publish_mosaic_slot.js "${ARGS[@]}"
+
+      - name: Commit updated publish receipt back to main
+        if: success()
+        run: |
+          if [ -n "$(git status --porcelain pxqxh-mosaic-draft-2026-12-15/schedule_plan.json)" ]; then
+            git config user.name "Wedding Lens Cloud Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add pxqxh-mosaic-draft-2026-12-15/schedule_plan.json
+            MSG=$(node -e 'const s = JSON.parse(require("fs").readFileSync("run_summary.json","utf8")); const p = s.results.filter(r=>r.status==="published").map(r=>"#"+r.postNumber+" ("+r.tileLabel+")").join(", "); console.log("chore: published @pxqxh mosaic " + (p || "update"));')
+            git commit -m "$MSG"
+            git push
+          else
+            echo "No state changes to commit."
+          fi
+
+      - name: Write summary & notify phone on live publish
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRACKING_ISSUE: '1'
+        run: node notify_run_summary.js
+
+      - name: Alert phone on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRACKING_ISSUE: '1'
+        run: node notify_run_summary.js --failed

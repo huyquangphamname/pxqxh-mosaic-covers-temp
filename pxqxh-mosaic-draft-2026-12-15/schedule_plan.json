@@ -1,0 +1,1474 @@
+{
+  "pipeline": "Wedding Lens · Instagram 3x2 Mosaic 6-Chapter Continuous Swipe Carousel Scheduler",
+  "account": "@pxqxh",
+  "status": "scheduled_option_a_wedding_day",
+  "createdAt": "2026-12-14T12:39:10.254Z",
+  "updatedAt": "2026-12-18T20:21:44.721Z",
+  "masterCoverSource": "Wedding_invitation_moisac_grid.png",
+  "masterCoverFitMode": "editorial-blur",
+  "mosaicGridPreview": "mosaic_grid_preview.jpg",
+  "scheduleWindow": {
+    "dates": [
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "postsPerDay": 3,
+    "timesLocal": [
+      "10:00",
+      "14:30",
+      "19:30"
+    ],
+    "timezone": "+07:00",
+    "postingOrderNote": "Posted in reverse reading order (R2C3 -> R2C2 -> R2C1 -> R1C3 -> R1C2 -> R1C1) so the 6 Reels form the complete 3x2 photo on Instagram by Wedding Day (20.12.2026)."
+  },
+  "uniquenessVerified": true,
+  "totalPosts": 6,
+  "posts": [
+    {
+      "account": "@pxqxh",
+      "platform": "instagram",
+      "mediaType": "CAROUSEL",
+      "status": "scheduled",
+      "postNumber": 1,
+      "scheduledAt": "2026-12-19T10:00:00+07:00",
+      "gridMosaic": {
+        "gridSize": "3x2",
+        "row": 2,
+        "col": 3,
+        "tileLabel": "R2C3",
+        "tilePosition": "Bottom-Right",
+        "profileCrop": "1012x1350 (3:4 center of 1080x1350 4:5 Slide #1)"
+      },
+      "chapter": {
+        "idx": 0,
+        "name": "Chapter 1 · Album Mở Màn"
+      },
+      "uniqueSeed": 240022,
+      "caption": "I was a kid looking for love, full of hope inside\nBut time was never kind to me, my heart grew cold as ice\nAll out of luck, thought I was stuck, alone for all my life\nBut I was proven wrong the moment I looked in your eyes\n\n♪ A Thousand Years — John Michael Howell, JVKE & ZVC\n@pxqxh · @vtthmy",
+      "files": {
+        "carouselDir": "carousel",
+        "slides": [
+          "slide_01_R2C3_4x5.jpg",
+          "slide_02_4x5.jpg",
+          "slide_03_4x5.jpg",
+          "slide_04_4x5.jpg",
+          "slide_05_4x5.jpg",
+          "slide_06_4x5.jpg",
+          "slide_07_4x5.jpg",
+          "slide_08_4x5.jpg",
+          "slide_09_4x5.jpg",
+          "slide_10_4x5.jpg"
+        ],
+        "cover4x5": "slide_01_R2C3_4x5.jpg",
+        "gridTile3x4": "grid_tile_01_R2C3_1012x1350.jpg",
+        "folderName": "01_2026-12-15_1130_R2C3"
+      },
+      "coverSha256": "2c3ee7b21f4e0301b6af137db8b85f5c411efed2ee9e84d021a4413227b55ad8",
+      "carouselSpecs": {
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "slideCount": 10,
+        "style": "continuous-infinite-swipe-left-uncropped",
+        "panoramaCanvas": "9720x1350",
+        "totalBytes": 2270611,
+        "featuredPhotos": [
+          {
+            "sourcePhoto": "Album/Bià.jpg",
+            "category": "detail",
+            "dims": "1249x874",
+            "naturalDims": "13209x9246",
+            "xRange": [
+              63,
+              1312
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "Album/My_New_Project_03.jpg",
+            "category": "family",
+            "dims": "1249x874",
+            "naturalDims": "15000x10500",
+            "xRange": [
+              1451,
+              2700
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "Album/My_New_Project_05.jpg",
+            "category": "family",
+            "dims": "1249x874",
+            "naturalDims": "15000x10500",
+            "xRange": [
+              2840,
+              4089
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "Album/My_New_Project_08.jpg",
+            "category": "hero",
+            "dims": "1249x874",
+            "naturalDims": "15000x10500",
+            "xRange": [
+              4229,
+              5478
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "Album/My_New_Project_10.jpg",
+            "category": "hero",
+            "dims": "1249x874",
+            "naturalDims": "15000x10500",
+            "xRange": [
+              5617,
+              6866
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "Album/My_New_Project_13.jpg",
+            "category": "hero",
+            "dims": "1249x874",
+            "naturalDims": "15000x10500",
+            "xRange": [
+              7006,
+              8255
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "Album/My_New_Project_15.jpg",
+            "category": "hero",
+            "dims": "1249x874",
+            "naturalDims": "15000x10500",
+            "xRange": [
+              8394,
+              9643
+            ],
+            "crossesSeam": true
+          }
+        ],
+        "slides": [
+          {
+            "index": 1,
+            "file": "slide_01_R2C3_4x5.jpg",
+            "role": "mosaic_cover",
+            "sourcePhoto": "Wedding_invitation_moisac_grid.png",
+            "bytes": 241266,
+            "sha256": "2c3ee7b21f4e0301b6af137db8b85f5c411efed2ee9e84d021a4413227b55ad8"
+          },
+          {
+            "index": 2,
+            "file": "slide_02_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 231129,
+            "sha256": "8c0e5d7be6eb93c41716c3467689c72b70fb4205febc0efebd14b322bd50357a"
+          },
+          {
+            "index": 3,
+            "file": "slide_03_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 306972,
+            "sha256": "0fece53b60f6a66414ea8a2b26a40fdec6de76638a30f15ebc96a7d5e815ba17"
+          },
+          {
+            "index": 4,
+            "file": "slide_04_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 211244,
+            "sha256": "44fc5c0ebcce10dc325c6a733dea23fb436f6e1df1ec131f4429f2ba78487302"
+          },
+          {
+            "index": 5,
+            "file": "slide_05_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 237964,
+            "sha256": "9e756dd2c0cfbffc5d2feeaa4fd88611edfb978f4ff0b61f9625a48a94c6f5db"
+          },
+          {
+            "index": 6,
+            "file": "slide_06_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 274550,
+            "sha256": "1c4bebc2a00472d277bdca6cf480516f83bb586509062b1c96786376c713d048"
+          },
+          {
+            "index": 7,
+            "file": "slide_07_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 271733,
+            "sha256": "62bf0916c87cf490900fa4d546139030f2b0ce53a6f28454022085e330f2dd55"
+          },
+          {
+            "index": 8,
+            "file": "slide_08_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 160607,
+            "sha256": "71dbfac8cb7b77839bd52b7f16c8c17eb9fdcd7dfd621a982b9ec5f0095577d9"
+          },
+          {
+            "index": 9,
+            "file": "slide_09_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 165250,
+            "sha256": "788f9b92fa1dd13c4feb946473e43c0e0c6db337bbfacdb4bf4faa58559ec064"
+          },
+          {
+            "index": 10,
+            "file": "slide_10_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 169896,
+            "sha256": "53dead441a227e359d1e933812e5d6f4f11415ca597d5964f8511f806df97b1c"
+          }
+        ]
+      }
+    },
+    {
+      "account": "@pxqxh",
+      "platform": "instagram",
+      "mediaType": "CAROUSEL",
+      "status": "scheduled",
+      "postNumber": 2,
+      "scheduledAt": "2026-12-19T14:30:00+07:00",
+      "gridMosaic": {
+        "gridSize": "3x2",
+        "row": 2,
+        "col": 2,
+        "tileLabel": "R2C2",
+        "tilePosition": "Bottom-Center",
+        "profileCrop": "1012x1350 (3:4 center of 1080x1350 4:5 Slide #1)"
+      },
+      "chapter": {
+        "idx": 1,
+        "name": "Chapter 2 · Khởi Đầu Hạnh Phúc"
+      },
+      "uniqueSeed": 209338,
+      "caption": "It's true, until I'm in the grave\nDarling, I'll love you\nFor a thousand years, dear\nTime is nothing when I'm here with you\n\n♪ A Thousand Years — John Michael Howell, JVKE & ZVC\n@pxqxh · @vtthmy",
+      "files": {
+        "carouselDir": "carousel",
+        "slides": [
+          "slide_01_R2C2_4x5.jpg",
+          "slide_02_4x5.jpg",
+          "slide_03_4x5.jpg",
+          "slide_04_4x5.jpg",
+          "slide_05_4x5.jpg",
+          "slide_06_4x5.jpg",
+          "slide_07_4x5.jpg",
+          "slide_08_4x5.jpg",
+          "slide_09_4x5.jpg",
+          "slide_10_4x5.jpg"
+        ],
+        "cover4x5": "slide_01_R2C2_4x5.jpg",
+        "gridTile3x4": "grid_tile_02_R2C2_1012x1350.jpg",
+        "folderName": "02_2026-12-15_1930_R2C2"
+      },
+      "coverSha256": "505700797fe0e27a0f444b93d72d9c5918e938fd392b11a9992aa2a25134db7d",
+      "carouselSpecs": {
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "slideCount": 10,
+        "style": "continuous-infinite-swipe-left-uncropped",
+        "panoramaCanvas": "9720x1350",
+        "totalBytes": 2729341,
+        "featuredPhotos": [
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3272.jpg",
+            "category": "hero",
+            "dims": "748x1124",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              73,
+              821
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3298.jpg",
+            "category": "family",
+            "dims": "698x1049",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              982,
+              1680
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3494.jpg",
+            "category": "hero",
+            "dims": "733x1102",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              1841,
+              2574
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3369.jpg",
+            "category": "family",
+            "dims": "705x1060",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              2735,
+              3440
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3618.jpg",
+            "category": "hero",
+            "dims": "748x1124",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              3601,
+              4349
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3445.jpg",
+            "category": "family",
+            "dims": "698x1049",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              4510,
+              5208
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3651.jpg",
+            "category": "hero",
+            "dims": "733x1102",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              5370,
+              6103
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_3821.jpg",
+            "category": "hero",
+            "dims": "705x1060",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              6264,
+              6969
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4089.jpg",
+            "category": "hero",
+            "dims": "748x1124",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              7180,
+              7928
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4111.jpg",
+            "category": "hero",
+            "dims": "698x1049",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              8039,
+              8737
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4202.jpg",
+            "category": "hero",
+            "dims": "733x1102",
+            "naturalDims": "3992x6000",
+            "xRange": [
+              8898,
+              9631
+            ],
+            "crossesSeam": false
+          }
+        ],
+        "slides": [
+          {
+            "index": 1,
+            "file": "slide_01_R2C2_4x5.jpg",
+            "role": "mosaic_cover",
+            "sourcePhoto": "Wedding_invitation_moisac_grid.png",
+            "bytes": 380799,
+            "sha256": "505700797fe0e27a0f444b93d72d9c5918e938fd392b11a9992aa2a25134db7d"
+          },
+          {
+            "index": 2,
+            "file": "slide_02_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 249945,
+            "sha256": "5b7983f69a8d6fc06f5f14fbdfe0422d323462130e011fcd207ee51dbd8440a2"
+          },
+          {
+            "index": 3,
+            "file": "slide_03_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 297797,
+            "sha256": "cd12dd4730082805fed6dc217c6953d36c6df1604ccfe120dea0aa9bb9fab567"
+          },
+          {
+            "index": 4,
+            "file": "slide_04_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 328968,
+            "sha256": "011b1b857aa06cacc57e7713eaed3cb0d6b8fadc7b074002c47979563143a0a9"
+          },
+          {
+            "index": 5,
+            "file": "slide_05_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 226510,
+            "sha256": "62bc66fc96c1d6b9eccfb7838fb436662829bf21fe312e480a2f6ff04778bbb9"
+          },
+          {
+            "index": 6,
+            "file": "slide_06_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 196809,
+            "sha256": "e2c333124ba9c8245f155d3829d53c763c7198840a7ee6eff55d59aac1696a39"
+          },
+          {
+            "index": 7,
+            "file": "slide_07_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 269714,
+            "sha256": "59b17b5412aa6f5fb44ab69646534bf2c3aee48993f28282aaab174a687191f6"
+          },
+          {
+            "index": 8,
+            "file": "slide_08_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 291154,
+            "sha256": "d1188db05fd406ffdeb43a31a95fce5e8f739c004be9479293820090d46567f7"
+          },
+          {
+            "index": 9,
+            "file": "slide_09_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 213384,
+            "sha256": "f220696f4ba88943f1028073d0aa2def42c9936809fcecf678142b1661994d64"
+          },
+          {
+            "index": 10,
+            "file": "slide_10_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 274261,
+            "sha256": "1f093a9a8d19c2329990158cedd8a3a56a6c4a3ca6eb6c380385fb638bf12203"
+          }
+        ]
+      }
+    },
+    {
+      "account": "@pxqxh",
+      "platform": "instagram",
+      "mediaType": "CAROUSEL",
+      "status": "scheduled",
+      "postNumber": 3,
+      "scheduledAt": "2026-12-19T19:30:00+07:00",
+      "gridMosaic": {
+        "gridSize": "3x2",
+        "row": 2,
+        "col": 1,
+        "tileLabel": "R2C1",
+        "tilePosition": "Bottom-Left",
+        "profileCrop": "1012x1350 (3:4 center of 1080x1350 4:5 Slide #1)"
+      },
+      "chapter": {
+        "idx": 2,
+        "name": "Chapter 3 · Gia Đình"
+      },
+      "uniqueSeed": 869927,
+      "caption": "All my fears, tears, those memories, they disappear with you\n'Til I turn into dust, I'll carry this love, my dear\nFor a thousand years\n\n♪ A Thousand Years — John Michael Howell, JVKE & ZVC\n@pxqxh · @vtthmy",
+      "files": {
+        "carouselDir": "carousel",
+        "slides": [
+          "slide_01_R2C1_4x5.jpg",
+          "slide_02_4x5.jpg",
+          "slide_03_4x5.jpg",
+          "slide_04_4x5.jpg",
+          "slide_05_4x5.jpg",
+          "slide_06_4x5.jpg",
+          "slide_07_4x5.jpg",
+          "slide_08_4x5.jpg",
+          "slide_09_4x5.jpg",
+          "slide_10_4x5.jpg"
+        ],
+        "cover4x5": "slide_01_R2C1_4x5.jpg",
+        "gridTile3x4": "grid_tile_03_R2C1_1012x1350.jpg",
+        "folderName": "03_2026-12-16_1130_R2C1"
+      },
+      "coverSha256": "957de7ef41fa66296ecd9959d3332327b96bc9de2f8618a2a0496ca4f6b35ba7",
+      "carouselSpecs": {
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "slideCount": 10,
+        "style": "continuous-infinite-swipe-left-uncropped",
+        "panoramaCanvas": "9720x1350",
+        "totalBytes": 2302293,
+        "featuredPhotos": [
+          {
+            "sourcePhoto": "03. All_images/hero_4 10 VTTHmy PS 016.jpg",
+            "category": "hero",
+            "dims": "746x1119",
+            "naturalDims": "3648x5472",
+            "xRange": [
+              54,
+              800
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "03. All_images/fam_4 10 VTTHmy PS 026.jpg",
+            "category": "family",
+            "dims": "697x1045",
+            "naturalDims": "3648x5472",
+            "xRange": [
+              920,
+              1617
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "03. All_images/fam_4 10 VTTHmy PS 175.jpg",
+            "category": "family",
+            "dims": "1246x831",
+            "naturalDims": "6720x4480",
+            "xRange": [
+              1737,
+              2983
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "03. All_images/fam_4 10 VTTHmy TT 159.jpg",
+            "category": "family",
+            "dims": "704x1056",
+            "naturalDims": "4672x7008",
+            "xRange": [
+              3103,
+              3807
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "03. All_images/hero_4 10 VTTHmy PS 362.jpg",
+            "category": "hero",
+            "dims": "746x1119",
+            "naturalDims": "4480x6720",
+            "xRange": [
+              3876,
+              4622
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "03. All_images/fam_4 10 VTTHmy TT 246.jpg",
+            "category": "family",
+            "dims": "1246x831",
+            "naturalDims": "7008x4672",
+            "xRange": [
+              4794,
+              6040
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "03. All_images/fam_4 10 VTTHmy TT 511.jpg",
+            "category": "family",
+            "dims": "1246x831",
+            "naturalDims": "7008x4672",
+            "xRange": [
+              6160,
+              7406
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "03. All_images/fam_Huy & Mỹ ĐH 91.jpg",
+            "category": "family",
+            "dims": "762x1056",
+            "naturalDims": "1535x2126",
+            "xRange": [
+              7526,
+              8288
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "03. All_images/detail_4 10 VTTHmy PS 269.jpg",
+            "category": "detail",
+            "dims": "1246x831",
+            "naturalDims": "5472x3648",
+            "xRange": [
+              8408,
+              9654
+            ],
+            "crossesSeam": true
+          }
+        ],
+        "slides": [
+          {
+            "index": 1,
+            "file": "slide_01_R2C1_4x5.jpg",
+            "role": "mosaic_cover",
+            "sourcePhoto": "Wedding_invitation_moisac_grid.png",
+            "bytes": 116064,
+            "sha256": "957de7ef41fa66296ecd9959d3332327b96bc9de2f8618a2a0496ca4f6b35ba7"
+          },
+          {
+            "index": 2,
+            "file": "slide_02_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 231266,
+            "sha256": "464be4776f095745650190ab6bb94ef8787034bb9b887f6a4d2d766de57746a1"
+          },
+          {
+            "index": 3,
+            "file": "slide_03_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 244559,
+            "sha256": "69c40181a96aaaa2668a4362db405ae18888a2fdeaa67864425dae8295e6dc5d"
+          },
+          {
+            "index": 4,
+            "file": "slide_04_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 250541,
+            "sha256": "04dd71bf6f4d9816e9e3293685a9bd879e1572b77dbd4dbd18cec70823a0d766"
+          },
+          {
+            "index": 5,
+            "file": "slide_05_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 259692,
+            "sha256": "0118f2af338dd735ecbadd38a4980ab8d8f2743d9f5454009ac27f16b85b8103"
+          },
+          {
+            "index": 6,
+            "file": "slide_06_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 257620,
+            "sha256": "02d8d4f3a18133ee4d4296df2cb48583494b4c31d58d88e7d5721c717a43762c"
+          },
+          {
+            "index": 7,
+            "file": "slide_07_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 260058,
+            "sha256": "c525828cd551fa538fef206907777e387ce80d6b49bc4ffbf85f523b6663981f"
+          },
+          {
+            "index": 8,
+            "file": "slide_08_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 264786,
+            "sha256": "37554b803d8f7990f4ba637a17a90b8df56295372620ca43a4db00d0ea4c8350"
+          },
+          {
+            "index": 9,
+            "file": "slide_09_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 258219,
+            "sha256": "fc03e6540ae11b71ba3e9adbc1264eb70cfb4e5c3b31dad1bd5f3b4e494e0126"
+          },
+          {
+            "index": 10,
+            "file": "slide_10_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 159488,
+            "sha256": "054eed2bc75c11003c86609d068117542726159e37a315aed508122b64004c8a"
+          }
+        ]
+      }
+    },
+    {
+      "account": "@pxqxh",
+      "platform": "instagram",
+      "mediaType": "CAROUSEL",
+      "status": "scheduled",
+      "postNumber": 4,
+      "scheduledAt": "2026-12-20T10:00:00+07:00",
+      "gridMosaic": {
+        "gridSize": "3x2",
+        "row": 1,
+        "col": 3,
+        "tileLabel": "R1C3",
+        "tilePosition": "Top-Right",
+        "profileCrop": "1012x1350 (3:4 center of 1080x1350 4:5 Slide #1)"
+      },
+      "chapter": {
+        "idx": 3,
+        "name": "Chapter 4 · Lễ Hôn Phối"
+      },
+      "uniqueSeed": 549208,
+      "caption": "Saw very soon, something will bloom, like a lotus flower\nThe bluest moon will soon be sun and turn to golden hour\nHours and days, lost in your gaze, losing track of time\nLearning how to slow it down, appreciate our lives\n\n♪ A Thousand Years — John Michael Howell, JVKE & ZVC\n@pxqxh · @vtthmy",
+      "files": {
+        "carouselDir": "carousel",
+        "slides": [
+          "slide_01_R1C3_4x5.jpg",
+          "slide_02_4x5.jpg",
+          "slide_03_4x5.jpg",
+          "slide_04_4x5.jpg",
+          "slide_05_4x5.jpg",
+          "slide_06_4x5.jpg",
+          "slide_07_4x5.jpg",
+          "slide_08_4x5.jpg",
+          "slide_09_4x5.jpg",
+          "slide_10_4x5.jpg"
+        ],
+        "cover4x5": "slide_01_R1C3_4x5.jpg",
+        "gridTile3x4": "grid_tile_04_R1C3_1012x1350.jpg",
+        "folderName": "04_2026-12-16_1930_R1C3"
+      },
+      "coverSha256": "c4e056696d3e3196fd9df155357843e0b426565097a79ab41bf16cfd8dca6ba0",
+      "carouselSpecs": {
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "slideCount": 10,
+        "style": "continuous-infinite-swipe-left-uncropped",
+        "panoramaCanvas": "9720x1350",
+        "totalBytes": 2112633,
+        "featuredPhotos": [
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 109.jpg",
+            "category": "hero",
+            "dims": "1208x872",
+            "naturalDims": "2126x1535",
+            "xRange": [
+              54,
+              1262
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 165.jpg",
+            "category": "family",
+            "dims": "732x1014",
+            "naturalDims": "1535x2126",
+            "xRange": [
+              1382,
+              2114
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 38.jpg",
+            "category": "hero",
+            "dims": "1208x872",
+            "naturalDims": "2126x1535",
+            "xRange": [
+              2234,
+              3442
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 191.jpg",
+            "category": "family",
+            "dims": "739x1024",
+            "naturalDims": "1535x2126",
+            "xRange": [
+              3562,
+              4301
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 12.jpg",
+            "category": "detail",
+            "dims": "784x1085",
+            "naturalDims": "1535x2126",
+            "xRange": [
+              4421,
+              5205
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 46.jpg",
+            "category": "hero",
+            "dims": "1208x872",
+            "naturalDims": "2126x1535",
+            "xRange": [
+              5325,
+              6533
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 70.jpg",
+            "category": "hero",
+            "dims": "769x1065",
+            "naturalDims": "1535x2126",
+            "xRange": [
+              6653,
+              7422
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 83.jpg",
+            "category": "hero",
+            "dims": "1208x872",
+            "naturalDims": "2126x1535",
+            "xRange": [
+              7542,
+              8750
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "slide - Tiệc Huy & Mỹ Hôn Phối/Tiệc Huy & Mỹ LC 99.jpg",
+            "category": "hero",
+            "dims": "784x1085",
+            "naturalDims": "1535x2126",
+            "xRange": [
+              8870,
+              9654
+            ],
+            "crossesSeam": false
+          }
+        ],
+        "slides": [
+          {
+            "index": 1,
+            "file": "slide_01_R1C3_4x5.jpg",
+            "role": "mosaic_cover",
+            "sourcePhoto": "Wedding_invitation_moisac_grid.png",
+            "bytes": 225885,
+            "sha256": "c4e056696d3e3196fd9df155357843e0b426565097a79ab41bf16cfd8dca6ba0"
+          },
+          {
+            "index": 2,
+            "file": "slide_02_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 158348,
+            "sha256": "005ace1172f61fbb519eee916bd8c9b75e4dbd95399b16cdd93f28f57c510b3c"
+          },
+          {
+            "index": 3,
+            "file": "slide_03_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 233047,
+            "sha256": "baaed6eae10bcae695fc2a17903c49ae4686bb5ed43a5d844efb0eece86ad649"
+          },
+          {
+            "index": 4,
+            "file": "slide_04_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 241883,
+            "sha256": "fe6a1113628f3b3d4547a27dd206a0b6b754838724686637be000ded993f6d1b"
+          },
+          {
+            "index": 5,
+            "file": "slide_05_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 172614,
+            "sha256": "02b34b6b518a674a1e7debd7d1352a7a884a753d72d37fbd34ec9cf56de25297"
+          },
+          {
+            "index": 6,
+            "file": "slide_06_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 237326,
+            "sha256": "644e04b488bad5a354de2f20fe48cc3ea567d2c3bf72ed81402bb7a76cb70f90"
+          },
+          {
+            "index": 7,
+            "file": "slide_07_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 247852,
+            "sha256": "bcb2dacf4a02add6db5c448b256f11dc4047ce915e110102fbf9bbe61404a997"
+          },
+          {
+            "index": 8,
+            "file": "slide_08_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 189127,
+            "sha256": "310ec04c419719d83ef238111d6dd57dffef2882f6b2382700082d68e94e6b9c"
+          },
+          {
+            "index": 9,
+            "file": "slide_09_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 177791,
+            "sha256": "970e1d89707e47ae1b0a88c7791d189d2f8a6e8fd2aa334c715c74eddc1331ae"
+          },
+          {
+            "index": 10,
+            "file": "slide_10_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 228760,
+            "sha256": "b2e509a06049b7f94e39d70878b63f62937c2b14a8de80191221a538fc16e4ef"
+          }
+        ]
+      }
+    },
+    {
+      "account": "@pxqxh",
+      "platform": "instagram",
+      "mediaType": "CAROUSEL",
+      "status": "scheduled",
+      "postNumber": 5,
+      "scheduledAt": "2026-12-20T14:30:00+07:00",
+      "gridMosaic": {
+        "gridSize": "3x2",
+        "row": 1,
+        "col": 2,
+        "tileLabel": "R1C2",
+        "tilePosition": "Top-Center",
+        "profileCrop": "1012x1350 (3:4 center of 1080x1350 4:5 Slide #1)"
+      },
+      "chapter": {
+        "idx": 4,
+        "name": "Chapter 5 · Tình Yêu Song Hành"
+      },
+      "uniqueSeed": 217993,
+      "caption": "Set it all on fire, let it burn up brighter\nLove is a flame, and it's dancing away, to David playing on a lyre\nSet it all on fire, let the smoke go higher\n'Cause darling, I'll love you\n\n♪ A Thousand Years — John Michael Howell, JVKE & ZVC\n@pxqxh · @vtthmy",
+      "files": {
+        "carouselDir": "carousel",
+        "slides": [
+          "slide_01_R1C2_4x5.jpg",
+          "slide_02_4x5.jpg",
+          "slide_03_4x5.jpg",
+          "slide_04_4x5.jpg",
+          "slide_05_4x5.jpg",
+          "slide_06_4x5.jpg",
+          "slide_07_4x5.jpg",
+          "slide_08_4x5.jpg",
+          "slide_09_4x5.jpg",
+          "slide_10_4x5.jpg"
+        ],
+        "cover4x5": "slide_01_R1C2_4x5.jpg",
+        "gridTile3x4": "grid_tile_05_R1C2_1012x1350.jpg",
+        "folderName": "05_2026-12-17_1130_R1C2"
+      },
+      "coverSha256": "3121c0cefbcfebd921615a34f861fb27a5afebfccbded00755be529317b495e7",
+      "carouselSpecs": {
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "slideCount": 10,
+        "style": "continuous-infinite-swipe-left-uncropped",
+        "panoramaCanvas": "9720x1350",
+        "totalBytes": 2812145,
+        "featuredPhotos": [
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0199.JPG",
+            "category": "hero",
+            "dims": "741x1111",
+            "naturalDims": "1991x2987",
+            "xRange": [
+              54,
+              795
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0210.JPG",
+            "category": "family",
+            "dims": "701x1038",
+            "naturalDims": "2290x3389",
+            "xRange": [
+              915,
+              1616
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0204.JPG",
+            "category": "hero",
+            "dims": "1237x836",
+            "naturalDims": "3359x2269",
+            "xRange": [
+              1736,
+              2973
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_9835.PNG",
+            "category": "family",
+            "dims": "708x1048",
+            "naturalDims": "2409x3566",
+            "xRange": [
+              3093,
+              3801
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0223.JPG",
+            "category": "hero",
+            "dims": "689x1111",
+            "naturalDims": "1896x3058",
+            "xRange": [
+              3921,
+              4610
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0208.JPG",
+            "category": "detail",
+            "dims": "701x1038",
+            "naturalDims": "2409x3566",
+            "xRange": [
+              4730,
+              5431
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0225.JPG",
+            "category": "hero",
+            "dims": "736x1090",
+            "naturalDims": "2409x3566",
+            "xRange": [
+              5551,
+              6287
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0228.JPG",
+            "category": "hero",
+            "dims": "708x1048",
+            "naturalDims": "2409x3566",
+            "xRange": [
+              6407,
+              7115
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_0235.JPG",
+            "category": "hero",
+            "dims": "741x1111",
+            "naturalDims": "2298x3447",
+            "xRange": [
+              7292,
+              8033
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_9822.PNG",
+            "category": "hero",
+            "dims": "701x1038",
+            "naturalDims": "2284x3381",
+            "xRange": [
+              8096,
+              8797
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "01. SG CP 8-6-2026/IMG_9824.JPG",
+            "category": "hero",
+            "dims": "737x1090",
+            "naturalDims": "2217x3281",
+            "xRange": [
+              8917,
+              9654
+            ],
+            "crossesSeam": false
+          }
+        ],
+        "slides": [
+          {
+            "index": 1,
+            "file": "slide_01_R1C2_4x5.jpg",
+            "role": "mosaic_cover",
+            "sourcePhoto": "Wedding_invitation_moisac_grid.png",
+            "bytes": 457276,
+            "sha256": "3121c0cefbcfebd921615a34f861fb27a5afebfccbded00755be529317b495e7"
+          },
+          {
+            "index": 2,
+            "file": "slide_02_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 244639,
+            "sha256": "d7b3a11977e46fcce41867fa2bba4de1e9d3ab5a6db2811f11bdecbed1cacf8c"
+          },
+          {
+            "index": 3,
+            "file": "slide_03_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 240183,
+            "sha256": "80efa8a02ace401faecc539909d527eb2a70ebacd5cbbb4f07107e72bc016ee7"
+          },
+          {
+            "index": 4,
+            "file": "slide_04_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 182938,
+            "sha256": "f1ce70d0f2c37beb73a2a6a957b2f8032138ff26dd81801287eef403e613eb9e"
+          },
+          {
+            "index": 5,
+            "file": "slide_05_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 271828,
+            "sha256": "0fb9bb3186503ab0ae31da75daa46fbdc239c207a22115f0be721f1779857be8"
+          },
+          {
+            "index": 6,
+            "file": "slide_06_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 352907,
+            "sha256": "6a6119718df155e109967df7bd38457670b7dae17d4bc9d0ae0645e5b07c68c5"
+          },
+          {
+            "index": 7,
+            "file": "slide_07_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 273148,
+            "sha256": "e752c46c68cd9324658225d9bfbfb1ca4349bf382830a0597a6ceec14ef80022"
+          },
+          {
+            "index": 8,
+            "file": "slide_08_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 278956,
+            "sha256": "da21c4f2c783063dc073b06097bae94ee115afece645e2d8e3ce9e0942d468a8"
+          },
+          {
+            "index": 9,
+            "file": "slide_09_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 266116,
+            "sha256": "acedfb4d8d916fd5d0a00733e6be6dc0020bd1a19ffa91b3b103e0cee12dd13d"
+          },
+          {
+            "index": 10,
+            "file": "slide_10_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 244154,
+            "sha256": "cefd495d28d2797bab8cbc31decb02f2a58638fd3136560d0f00861072bc6ac6"
+          }
+        ]
+      }
+    },
+    {
+      "account": "@pxqxh",
+      "platform": "instagram",
+      "mediaType": "CAROUSEL",
+      "status": "scheduled",
+      "postNumber": 6,
+      "scheduledAt": "2026-12-20T19:30:00+07:00",
+      "gridMosaic": {
+        "gridSize": "3x2",
+        "row": 1,
+        "col": 1,
+        "tileLabel": "R1C1",
+        "tilePosition": "Top-Left",
+        "profileCrop": "1012x1350 (3:4 center of 1080x1350 4:5 Slide #1)"
+      },
+      "chapter": {
+        "idx": 5,
+        "name": "Chapter 6 · Trăm Năm Hạnh Phúc"
+      },
+      "uniqueSeed": 487349,
+      "caption": "For a thousand years, dear\nTime is nothing when I'm here with you\n'Til the air leaves my lungs, with each breath, I'll hold you near\n'Til I turn into dust, I'll carry this love, my dear\nFor a thousand years\n\n♪ A Thousand Years — John Michael Howell, JVKE & ZVC\n@pxqxh · @vtthmy",
+      "files": {
+        "carouselDir": "carousel",
+        "slides": [
+          "slide_01_R1C1_4x5.jpg",
+          "slide_02_4x5.jpg",
+          "slide_03_4x5.jpg",
+          "slide_04_4x5.jpg",
+          "slide_05_4x5.jpg",
+          "slide_06_4x5.jpg",
+          "slide_07_4x5.jpg",
+          "slide_08_4x5.jpg",
+          "slide_09_4x5.jpg",
+          "slide_10_4x5.jpg"
+        ],
+        "cover4x5": "slide_01_R1C1_4x5.jpg",
+        "gridTile3x4": "grid_tile_06_R1C1_1012x1350.jpg",
+        "folderName": "06_2026-12-17_1930_R1C1"
+      },
+      "coverSha256": "0975044f3532d14826dcf0a3797d2cb8a22ff349615898b3f6ac463a5161c9f8",
+      "carouselSpecs": {
+        "width": 1080,
+        "height": 1350,
+        "ratio": "4:5",
+        "slideCount": 10,
+        "style": "continuous-infinite-swipe-left-uncropped",
+        "panoramaCanvas": "9720x1350",
+        "totalBytes": 2260700,
+        "featuredPhotos": [
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4204.jpg",
+            "category": "hero",
+            "dims": "698x1049",
+            "naturalDims": "3992x6000",
+            "xRange": [
+              54,
+              752
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4263.jpg",
+            "category": "family",
+            "dims": "652x980",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              872,
+              1524
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4376.jpg",
+            "category": "family",
+            "dims": "685x1029",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              1644,
+              2329
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4486.jpg",
+            "category": "hero",
+            "dims": "1168x777",
+            "naturalDims": "6048x4024",
+            "xRange": [
+              2449,
+              3617
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4597.jpg",
+            "category": "hero",
+            "dims": "1168x777",
+            "naturalDims": "6048x4024",
+            "xRange": [
+              3737,
+              4905
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4739.jpg",
+            "category": "hero",
+            "dims": "652x980",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              4963,
+              5615
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4782.jpg",
+            "category": "hero",
+            "dims": "685x1029",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              5796,
+              6481
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4818.jpg",
+            "category": "hero",
+            "dims": "658x990",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              6601,
+              7259
+            ],
+            "crossesSeam": false
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4241.jpg",
+            "category": "hero",
+            "dims": "698x1049",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              7379,
+              8077
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4248.jpg",
+            "category": "hero",
+            "dims": "652x980",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              8136,
+              8788
+            ],
+            "crossesSeam": true
+          },
+          {
+            "sourcePhoto": "04. Pre-wedding đã chỉnh sửa/RIC_4834.jpg",
+            "category": "detail",
+            "dims": "685x1029",
+            "naturalDims": "4024x6048",
+            "xRange": [
+              8969,
+              9654
+            ],
+            "crossesSeam": false
+          }
+        ],
+        "slides": [
+          {
+            "index": 1,
+            "file": "slide_01_R1C1_4x5.jpg",
+            "role": "mosaic_cover",
+            "sourcePhoto": "Wedding_invitation_moisac_grid.png",
+            "bytes": 216616,
+            "sha256": "0975044f3532d14826dcf0a3797d2cb8a22ff349615898b3f6ac463a5161c9f8"
+          },
+          {
+            "index": 2,
+            "file": "slide_02_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 286495,
+            "sha256": "95c4414c25309e13ce6cb0d11f68c68a3e0b988871f7e71dba77905debfa83eb"
+          },
+          {
+            "index": 3,
+            "file": "slide_03_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 335055,
+            "sha256": "f932fb9d1155664b2b2d13b52a63d1fd1b41b698144797bee10fab040021abc7"
+          },
+          {
+            "index": 4,
+            "file": "slide_04_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 257851,
+            "sha256": "ef4a24ed9530826ae9aadf33ea7693cf18ef22ace2590da33b2bde95b5ddcf9d"
+          },
+          {
+            "index": 5,
+            "file": "slide_05_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 173732,
+            "sha256": "1e9f77e1f2c9c6d013eac52eaa2bdaad9468b2cee56cdbbd871c3da6513583d2"
+          },
+          {
+            "index": 6,
+            "file": "slide_06_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 177764,
+            "sha256": "7aee7729d986c77d1430cc23cf3a96e60c1d80f11b2e2056dba85d424ec7eae2"
+          },
+          {
+            "index": 7,
+            "file": "slide_07_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 160941,
+            "sha256": "4b9cce0f2ff5d77be0d0b2fd4ba7102e98ec45d9fec17a21e4cf2b8bd5eb24c5"
+          },
+          {
+            "index": 8,
+            "file": "slide_08_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 202105,
+            "sha256": "76c38f472179c9592b40f41f57b99d3d438004d47dc850c27ba85d6307171dde"
+          },
+          {
+            "index": 9,
+            "file": "slide_09_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 276784,
+            "sha256": "d804b0b2b1380d2dafdc17fa281c9e23df023100625aab45ca6f20bc72d01ae8"
+          },
+          {
+            "index": 10,
+            "file": "slide_10_4x5.jpg",
+            "role": "continuous_panorama_slice",
+            "layout": "100pct-uncropped-continuous-scroll",
+            "bytes": 173357,
+            "sha256": "16cd60cb26954c24596351cb3fada7474692c018a1e40be0cb1bb12ed1213044"
+          }
+        ]
+      }
+    }
+  ],
+  "partnerHandle": "@vtthmy",
+  "captionTheme": "John Michael Howell, JVKE, & ZVC - A Thousand Years",
+  "mediaType": "CAROUSEL",
+  "carouselChaptersPreview": "carousel_chapters_preview.jpg"
+}
